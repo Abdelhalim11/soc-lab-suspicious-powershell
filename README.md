@@ -1,5 +1,7 @@
 # Incident Report: Suspicious PowerShell Execution
-
+<p align="center">
+  <img src="SOC Home Lab Investigation Infographic.png" alt="SOC Home Lab - Suspicious PowerShell Investigation" width="100%">
+</p>
 > Home lab project. The activity was an **authorized, harmless simulation** that I ran and then investigated as a SOC analyst.
 > User names, host names and IP addresses are redacted or cropped in the screenshots.
 
